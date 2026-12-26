@@ -1,0 +1,130 @@
+[
+  {
+    "_id": "in-mumbai-1",
+    "name": "Sea View Resort",
+    "location": "Mumbai, India",
+    "price": 150,
+    "rating": 4.5,
+    "image": "https://via.placeholder.com/400x300?text=Sea+View+Resort"
+  },
+  {
+    "_id": "in-mumbai-2",
+    "name": "Gateway Hotel",
+    "location": "Mumbai, India",
+    "price": 180,
+    "rating": 4.2,
+    "image": "https://via.placeholder.com/400x300?text=Gateway+Hotel"
+  },
+  {
+    "_id": "in-delhi-1",
+    "name": "Heritage Palace",
+    "location": "Delhi, India",
+    "price": 200,
+    "rating": 4.7,
+    "image": "https://via.placeholder.com/400x300?text=Heritage+Palace"
+  },
+  {
+    "_id": "in-delhi-2",
+    "name": "Capital Comfort",
+    "location": "Delhi, India",
+    "price": 130,
+    "rating": 4.3,
+    "image": "https://via.placeholder.com/400x300?text=Capital+Comfort"
+  },
+  {
+    "_id": "in-bangalore-1",
+    "name": "Silicon Valley Inn",
+    "location": "Bangalore, India",
+    "price": 170,
+    "rating": 4.4,
+    "image": "https://via.placeholder.com/400x300?text=Silicon+Valley+Inn"
+  },
+  {
+    "_id": "in-bangalore-2",
+    "name": "Garden City Lodge",
+    "location": "Bangalore, India",
+    "price": 145,
+    "rating": 4.1,
+    "image": "https://via.placeholder.com/400x300?text=Garden+City+Lodge"
+  },
+  {
+    "_id": "in-chennai-1",
+    "name": "Marina Bay Hotel",
+    "location": "Chennai, India",
+    "price": 160,
+    "rating": 4.5,
+    "image": "https://via.placeholder.com/400x300?text=Marina+Bay+Hotel"
+  },
+  {
+    "_id": "in-chennai-2",
+    "name": "Southern Comfort",
+    "location": "Chennai, India",
+    "price": 120,
+    "rating": 4.2,
+    "image": "https://via.placeholder.com/400x300?text=Southern+Comfort"
+  },
+  {
+    "_id": "in-hyderabad-1",
+    "name": "Pearl City Resort",
+    "location": "Hyderabad, India",
+    "price": 155,
+    "rating": 4.6,
+    "image": "https://via.placeholder.com/400x300?text=Pearl+City+Resort"
+  },
+  {
+    "_id": "in-hyderabad-2",
+    "name": "Deccan Delight",
+    "location": "Hyderabad, India",
+    "price": 140,
+    "rating": 4.3,
+    "image": "https://via.placeholder.com/400x300?text=Deccan+Delight"
+  },
+  {
+    "_id": "in-pune-1",
+    "name": "Green Valley Hotel",
+    "location": "Pune, India",
+    "price": 130,
+    "rating": 4.4,
+    "image": "https://via.placeholder.com/400x300?text=Green+Valley+Hotel"
+  },
+  {
+    "_id": "in-pune-2",
+    "name": "Hilltop Retreat",
+    "location": "Pune, India",
+    "price": 150,
+    "rating": 4.5,
+    "image": "https://via.placeholder.com/400x300?text=Hilltop+Retreat"
+  },
+  {
+    "_id": "in-jaipur-1",
+    "name": "Royal Palace Inn",
+    "location": "Jaipur, India",
+    "price": 180,
+    "rating": 4.6,
+    "image": "https://via.placeholder.com/400x300?text=Royal+Palace+Inn"
+  },
+  {
+    "_id": "in-jaipur-2",
+    "name": "Pink City Resort",
+    "location": "Jaipur, India",
+    "price": 165,
+    "rating": 4.4,
+    "image": "https://via.placeholder.com/400x300?text=Pink+City+Resort"
+  },
+  {
+    "_id": "in-kolkata-1",
+    "name": "Riverfront Hotel",
+    "location": "Kolkata, India",
+    "price": 140,
+    "rating": 4.3,
+    "image": "https://via.placeholder.com/400x300?text=Riverfront+Hotel"
+  },
+  {
+    "_id": "in-kolkata-2",
+    "name": "Bengal Comfort",
+    "location": "Kolkata, India",
+    "price": 125,
+    "rating": 4.2,
+    "image": "https://via.placeholder.com/400x300?text=Bengal+Comfort"
+  }
+]
